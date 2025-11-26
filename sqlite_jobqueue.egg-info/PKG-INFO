@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: sqlite-jobqueue
+Version: 0.0.1
+Summary: My package description
+Author-email: Anthony Gatti <anthony.a.gatti@gmail.com>
+License: MIT
+Keywords: python
+Classifier: Development Status :: 3 - Alpha
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Topic :: Scientific/Engineering
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: license-file
